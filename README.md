@@ -2,6 +2,8 @@
 
 Code for an ACIES project: program an Arduino car (from a WRE Robotics kit) to get through a maze using only **one ultrasonic sensor**.
 
+**Result:** placed 3rd of 8 teams.
+
 ## How it works
 
 The car runs a small state machine (`maze_navigation.ino`):
